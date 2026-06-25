@@ -1,0 +1,22 @@
+@import url('https://fonts.googleapis.com/css2?family=Work+Sans:ital,wght@0,100..900;1,100..900&display=swap');
+
+@import "tailwindcss";
+
+body{background-color: rgb(250, 255, 255); font-family: Work+Sans;}
+.bg-user{
+  background: rgb(241,31,4);
+  background: linear-gradient(165deg, rgba(241,31,4,0.5213257177871149) 19%, rgba(94,244,6,0.5269279586834734) 52%, rgba(4,51,179,0.4989167542016807) 90%);
+}
+.active{color: orange;}
+
+/* SWIPER JS ARROW CUSTOM */
+.swiper .swiper-button-next::after,
+.swiper .swiper-button-prev::after {
+  font-size: 16px;
+  font-weight: bold;
+  color: seashell;
+  background-color: rgb(187, 186, 186);
+  padding: 15px 10px;
+  border-radius: 5%;
+  position: absolute;
+}

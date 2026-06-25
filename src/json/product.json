@@ -1,0 +1,195 @@
+[
+    {
+        "_id": 1,
+        "product_name": "Canon R100 Mirrorless Camera RF-S 18-45mm f/4.5-6.3 IS STM",
+        "price": 500,
+        "sales_price": 399,
+        "images": [
+            {
+                "_id": 1,
+                "path": "https://i.pinimg.com/736x/05/b5/a2/05b5a2ae4b4a47ae9a347aff7f96a2f0.jpg"
+            },
+            {
+                "_id": 2,
+                "path": "https://i.pinimg.com/736x/78/fb/a2/78fba21e325e355ed881b36756d258c7.jpg"
+            },
+            {
+                "_id": 3,
+                "path": "https://i.pinimg.com/736x/9b/3d/93/9b3d93c4683a5eeb25e70f94582b57a6.jpg"
+            },
+            {
+                "_id": 4,
+                "path": "https://i.pinimg.com/736x/10/0d/6b/100d6bee7165d9ea11d4821ad6598150.jpg"
+            }
+        ]
+    },
+    {
+        "_id": 2,
+        "product_name": "Canon R100 Mirrorless Camera RF-S 18-45mm f/4.5-6.3 IS STM",
+        "price": 500,
+        "sales_price": 399,
+        "images": [
+            {
+                "_id": 1,
+                "path": "https://i.pinimg.com/736x/78/fb/a2/78fba21e325e355ed881b36756d258c7.jpg"
+            },
+            {
+                "_id": 2,
+                "path": "https://i.pinimg.com/736x/05/b5/a2/05b5a2ae4b4a47ae9a347aff7f96a2f0.jpg"
+            },
+            {
+                "_id": 3,
+                "path": "https://i.pinimg.com/736x/9b/3d/93/9b3d93c4683a5eeb25e70f94582b57a6.jpg"
+            },
+            {
+                "_id": 4,
+                "path": "https://i.pinimg.com/736x/10/0d/6b/100d6bee7165d9ea11d4821ad6598150.jpg"
+            }
+        ]
+    },
+    {
+        "_id": 3,
+        "product_name": "Canon R100 Mirrorless Camera RF-S 18-45mm f/4.5-6.3 IS STM",
+        "price": 500,
+        "sales_price": 399,
+        "images": [
+            {
+                "_id": 4,
+                "path": "https://i.pinimg.com/736x/10/0d/6b/100d6bee7165d9ea11d4821ad6598150.jpg"
+            },
+            {
+                "_id": 1,
+                "path": "https://i.pinimg.com/736x/78/fb/a2/78fba21e325e355ed881b36756d258c7.jpg"
+            },
+            {
+                "_id": 2,
+                "path": "https://i.pinimg.com/736x/05/b5/a2/05b5a2ae4b4a47ae9a347aff7f96a2f0.jpg"
+            },
+            {
+                "_id": 3,
+                "path": "https://i.pinimg.com/736x/9b/3d/93/9b3d93c4683a5eeb25e70f94582b57a6.jpg"
+            }
+        ]
+    },
+    {
+        "_id": 4,
+        "product_name": "Canon R100 Mirrorless Camera RF-S 18-45mm f/4.5-6.3 IS STM",
+        "price": 500,
+        "sales_price": 399,
+        "images": [
+            {
+                "_id": 4,
+                "path": "https://i.pinimg.com/736x/10/0d/6b/100d6bee7165d9ea11d4821ad6598150.jpg"
+            },
+            {
+                "_id": 1,
+                "path": "https://i.pinimg.com/736x/78/fb/a2/78fba21e325e355ed881b36756d258c7.jpg"
+            },
+            {
+                "_id": 2,
+                "path": "https://i.pinimg.com/736x/05/b5/a2/05b5a2ae4b4a47ae9a347aff7f96a2f0.jpg"
+            },
+            {
+                "_id": 3,
+                "path": "https://i.pinimg.com/736x/9b/3d/93/9b3d93c4683a5eeb25e70f94582b57a6.jpg"
+            }
+        ]
+    },
+    {
+        "_id": 5,
+        "product_name": "Canon R100 Mirrorless Camera RF-S 18-45mm f/4.5-6.3 IS STM",
+        "price": 500,
+        "sales_price": 399,
+        "images": [
+            {
+                "_id": 4,
+                "path": "https://i.pinimg.com/736x/10/0d/6b/100d6bee7165d9ea11d4821ad6598150.jpg"
+            },
+            {
+                "_id": 1,
+                "path": "https://i.pinimg.com/736x/78/fb/a2/78fba21e325e355ed881b36756d258c7.jpg"
+            },
+            {
+                "_id": 2,
+                "path": "https://i.pinimg.com/736x/05/b5/a2/05b5a2ae4b4a47ae9a347aff7f96a2f0.jpg"
+            },
+            {
+                "_id": 3,
+                "path": "https://i.pinimg.com/736x/9b/3d/93/9b3d93c4683a5eeb25e70f94582b57a6.jpg"
+            }
+        ]
+    },
+    {
+        "_id": 6,
+        "product_name": "Canon R100 Mirrorless Camera RF-S 18-45mm f/4.5-6.3 IS STM",
+        "price": 500,
+        "sales_price": 399,
+        "images": [
+            {
+                "_id": 4,
+                "path": "https://i.pinimg.com/736x/10/0d/6b/100d6bee7165d9ea11d4821ad6598150.jpg"
+            },
+            {
+                "_id": 1,
+                "path": "https://i.pinimg.com/736x/78/fb/a2/78fba21e325e355ed881b36756d258c7.jpg"
+            },
+            {
+                "_id": 2,
+                "path": "https://i.pinimg.com/736x/05/b5/a2/05b5a2ae4b4a47ae9a347aff7f96a2f0.jpg"
+            },
+            {
+                "_id": 3,
+                "path": "https://i.pinimg.com/736x/9b/3d/93/9b3d93c4683a5eeb25e70f94582b57a6.jpg"
+            }
+        ]
+    },
+    {
+        "_id": 7,
+        "product_name": "Canon R100 Mirrorless Camera RF-S 18-45mm f/4.5-6.3 IS STM",
+        "price": 500,
+        "sales_price": 399,
+        "images": [
+            {
+                "_id": 4,
+                "path": "https://i.pinimg.com/736x/10/0d/6b/100d6bee7165d9ea11d4821ad6598150.jpg"
+            },
+            {
+                "_id": 1,
+                "path": "https://i.pinimg.com/736x/78/fb/a2/78fba21e325e355ed881b36756d258c7.jpg"
+            },
+            {
+                "_id": 2,
+                "path": "https://i.pinimg.com/736x/05/b5/a2/05b5a2ae4b4a47ae9a347aff7f96a2f0.jpg"
+            },
+            {
+                "_id": 3,
+                "path": "https://i.pinimg.com/736x/9b/3d/93/9b3d93c4683a5eeb25e70f94582b57a6.jpg"
+            }
+        ]
+    },
+    {
+        "_id": 8,
+        "product_name": "Canon R100 Mirrorless Camera RF-S 18-45mm f/4.5-6.3 IS STM",
+        "price": 500,
+        "sales_price": 399,
+        "images": [
+            {
+                "_id": 4,
+                "path": "https://i.pinimg.com/736x/10/0d/6b/100d6bee7165d9ea11d4821ad6598150.jpg"
+            },
+            {
+                "_id": 1,
+                "path": "https://i.pinimg.com/736x/78/fb/a2/78fba21e325e355ed881b36756d258c7.jpg"
+            },
+            {
+                "_id": 2,
+                "path": "https://i.pinimg.com/736x/05/b5/a2/05b5a2ae4b4a47ae9a347aff7f96a2f0.jpg"
+            },
+            {
+                "_id": 3,
+                "path": "https://i.pinimg.com/736x/9b/3d/93/9b3d93c4683a5eeb25e70f94582b57a6.jpg"
+            }
+        ]
+    }
+
+]
