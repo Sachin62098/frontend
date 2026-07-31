@@ -11,9 +11,9 @@ const Cart = () => {
 
     return (
         <Layout>
-            <div className='px-5 py-10'>
+            <div className='px-5 py-10 bg-white'>
                 {cart.length < 1 ?
-                    <div className='w-full flex flex-col justify-center items-center'>
+                    <div className='w-full flex flex-col justify-center items-center '>
                         <img src={missingcart} alt='missing cart' className='h-[250px] mb-4' />
                         <h4 className='text-orange-400 text-lg font-semibold'>Your cart is empty</h4>
                         <p className='text-sm text-gray-800 mb-3'>Looks like you have not add anything to your cart.</p>
@@ -23,7 +23,9 @@ const Cart = () => {
                     </div>
                     :
                     <div>
-                        <h2 className='w-full font-semibold mb-5 p-2 bg-blue-300 rounded text-white shadow'>Your Shoping Cart</h2>
+                        <h2 className='w-full font-semibold mb-5 p-2 bg-blue-300 rounded text-white'>
+                            Your Shoping Cart
+                        </h2>
                         <div className='w-full flex flex-col lg:flex-row mt-2 gap-10'>
                             <div className='w-full h-auto px-5 bg-white rounded'>
                                 {cart.map((product) => (

@@ -7,9 +7,9 @@ const ProductCart = ({ product }) => {
     const discount = Math.floor((product?.price - product?.sales_price) / (product?.price / 100))
 
     return (
-        <div className='w-full flex justify-between items-center my-3 '>
+        <div className='w-full flex justify-between items-center my-3 border border-gray-100 rounded'>
             <div className='w-[90%] flex items-center gap-5'>
-                <img src={product.image} alt="product-image" className='w-[65px] h-[65px] border rounded border-gray-100 p-2' />
+                <img src={product.image} alt="product-image" className='w-[65px] h-[65px] p-2' />
                 <div className='w-[50%]'>
                     <p className='text-gray-500 text-sm sm:font-medium'>{product.product_title.substring(0, 30)}</p>
                     <p className='text-gray-400 text-xs'>Company : {product.company_name}</p>

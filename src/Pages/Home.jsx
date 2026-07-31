@@ -17,7 +17,7 @@ const Home = () => {
     try {
       await axios.get(`${import.meta.env.VITE_API_URL}/api/v1/product`)
         .then((response) => {
-          const data = response.data.product?.slice(0, 8)
+          const data = response.data.product?.slice(0, 30)
           setProduct(data)
         })
     } catch (error) {
@@ -53,8 +53,8 @@ const Home = () => {
         }
       </Swiper>
       <div className="w-full bg-white">
-        <h2 className="text-center p-3 border-b border-gray-200 font-medium">All Products</h2>
-        <div className="grid grid-cols-2 md:grid-cols-4 xl:grid-cols-6 gap-4 p-4">
+        <h2 className="text-center p-3 bg-yellow-300 font-medium">All Products</h2>
+        <div className="grid grid-cols-2 md:grid-cols-4 xl:grid-cols-6 gap-4 px-4 py-8">
           {product?.map((product) =>
             <Link key={product._id} to={`/product-details/${product.slug}`}>
               <ProductCard product={product} />

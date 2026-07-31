@@ -26,7 +26,7 @@ const Products = () => {
 
     return (
         <Layout>
-            <div className="grid grid-cols-6 gap-4 p-5 bg-white">
+            <div className="grid grid-cols-2 md:grid-cols-4 xl:grid-cols-6 gap-4 p-4 bg-white">
                 {product?.map((product) =>
                     <Link to={`/product-details/${product.slug}`}>
                         <ProductCard product={product} key={product._id} />

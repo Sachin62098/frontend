@@ -94,8 +94,8 @@ const PlaceOrder = () => {
 
   return (
     <Layout>
-      <div className='bg-white p-5 my-10 shadow rounded'>
-        <div className='w-full lg:flex flex-row gap-18'>
+      <div className='bg-white px-5 shadow rounded'>
+        <div className='w-full pt-10 lg:flex flex-row gap-18'>
           {/* PLACE ORDER SUMMARY */}
           <div className='w-full lg:w-[50%] mb-8 lg:mb-0 h-auto'>
             <h2 className='font-medium py-2 px-3 text-gray-700 rounded bg-pink-200'>Your Order</h2>
@@ -122,10 +122,10 @@ const PlaceOrder = () => {
             <form onSubmit={handleSubmit} className='grid grid-cols-1 sm:grid-cols-2 gap-3 py-4'>
               {/* NAME  */}
               <div>
-                <input className='w-full text-sm text-gray-400 border rounded px-2 p-1 outline-none'
+                <input className='w-full text-sm text-gray-700 rounded p-2 outline-none border border-gray-200'
                   type='text'
                   name='full_name'
-                  placeholder='Full name'
+                  placeholder='Full Name'
                   value={order.full_name}
                   onChange={handleChange}
                 />
@@ -133,10 +133,10 @@ const PlaceOrder = () => {
               </div>
               {/* MOBILE */}
               <div>
-                <input className='w-full text-sm text-gray-400 border rounded px-2 p-1 outline-none'
+                <input className='w-full text-sm text-gray-700 rounded p-2 outline-none border border-gray-200'
                   type='text'
                   name='mobile_number'
-                  placeholder='Mobile/Phone'
+                  placeholder='Mobile Number'
                   maxLength={10}
                   value={order.mobile_number}
                   onChange={handleChange}
@@ -145,7 +145,7 @@ const PlaceOrder = () => {
               </div>
               {/* VILLAGE */}
               <div>
-                <input className='w-full text-sm text-gray-400 border rounded px-2 p-1 outline-none'
+                <input className='w-full text-sm text-gray-700 rounded p-2 outline-none border border-gray-200'
                   type='text'
                   name='village'
                   placeholder='Village'
@@ -156,7 +156,7 @@ const PlaceOrder = () => {
               </div>
               {/* POST */}
               <div>
-                <input className='w-full text-sm text-gray-400 border rounded px-2 p-1 outline-none'
+                <input className='w-full text-sm text-gray-700 rounded p-2 outline-none border border-gray-200'
                   type='text'
                   name='post'
                   placeholder='Post-Office'
@@ -167,7 +167,7 @@ const PlaceOrder = () => {
               </div>
               {/* CITY/TOWN */}
               <div>
-                <input className='w-full text-sm text-gray-400 border rounded px-2 p-1 outline-none'
+                <input className='w-full text-sm text-gray-700 rounded p-2 outline-none border border-gray-200'
                   type='text'
                   name='distric'
                   placeholder='City/Town'
@@ -178,7 +178,7 @@ const PlaceOrder = () => {
               </div>
               {/* STATE */}
               <div>
-                <select className='w-full text-sm text-gray-400 border rounded px-2 p-1 outline-none'
+                <select className='w-full text-sm text-gray-700 rounded p-2 outline-none border border-gray-200'
                   name='state'
                   value={order.state}
                   onChange={handleChange}>
@@ -191,7 +191,7 @@ const PlaceOrder = () => {
               </div>
               {/* PINCODE */}
               <div>
-                <input className='w-full text-sm text-gray-400 border rounded px-2 p-1 outline-none'
+                <input className='w-full text-sm text-gray-700 rounded p-2 outline-none border border-gray-200'
                   type='text'
                   name='pincode'
                   placeholder='Pin-Code'

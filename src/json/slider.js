@@ -20,4 +20,5 @@ export const sliderList = [
         id: 4,
         image: Image4
     },
+    
 ]
